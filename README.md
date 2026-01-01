@@ -21,10 +21,20 @@ A minimalist autonomous agent framework for Claude Code. Achieves continuous ite
 
 ### As Template
 
+**Mac/Linux:**
+
 ```bash
 git clone https://github.com/hanibalsk/claude-auto-agents.git
 cd claude-auto-agents
 ./install.sh
+```
+
+**Windows:**
+
+```powershell
+git clone https://github.com/hanibalsk/claude-auto-agents.git
+cd claude-auto-agents
+./install.ps1
 ```
 
 ## Usage
